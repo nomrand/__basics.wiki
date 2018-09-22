@@ -40,11 +40,38 @@ then add setting to .eslintrc.js
   "jest/globals": true
 }
 ```
-about `https://www.npmjs.com/package/eslint-plugin-jest`
+*about `<https://www.npmjs.com/package/eslint-plugin-jest>`.*
 
 ## Visual Studio Code
-### ESLint
-- Add-on install
+### Add-on
+- ESLint
 
 # Files
-## 
+## for ESLint
+- .eslintrc.js
+
+rules and settings. 
+
+## for Testing
+- jest.config.js
+
+test setting (fist loaded js=jest-setup.js) & and other settings are set.
+
+- jest-setup.js
+
+global env var set.
+
+## for CI
+- .travis.yml
+
+settings. _**MUST CHANGE "app"**_
+```
+....
+deploy:
+  provider: heroku
+  api_key: ${HEROKU_API_KEY}
+  app: XXXXXX
+```
+
+and
+MUST BE SET HEROKU_API_KEY on Heroku.
