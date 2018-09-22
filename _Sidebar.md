@@ -2,7 +2,7 @@
 
 ### Node.js
 
-- [Sample Project](https://github.com/nomrand/__basics/wiki/Node.js--Sample-Project)
+- [Sample Project](https://github.com/nomrand/__basics/tree/master/nodejs)
 - [Developing](https://github.com/nomrand/__basics/wiki/Node.js--Developing)
 - [Testing](https://github.com/nomrand/__basics/wiki/Node.js--Testing)
 - [Deploying](https://github.com/nomrand/__basics/wiki/Node.js--Deploying)
