@@ -10,6 +10,8 @@
 | Testing Framework | Jest |
 | Deploy | Heroku |
 
+appli url is *https://XXXXAPP_NAMEXXXX.herokuapp.com/*
+
 # Install
 ## Create node.js files
 ```
@@ -40,7 +42,7 @@ then add setting to .eslintrc.js
   "jest/globals": true
 }
 ```
-*about `<https://www.npmjs.com/package/eslint-plugin-jest>`.*
+*about <https://www.npmjs.com/package/eslint-plugin-jest>.*
 
 ## Visual Studio Code
 ### Add-on
@@ -74,4 +76,4 @@ deploy:
 ```
 
 and
-MUST BE SET HEROKU_API_KEY on Heroku.
+_**MUST BE SET HEROKU_API_KEY on Heroku.**_
