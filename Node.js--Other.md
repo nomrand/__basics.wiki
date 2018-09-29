@@ -2,7 +2,7 @@
 # Headless Browser (Puppeteer)
 in Heroku console,
 ```
-heroku buildpacks:add https://github.com/CoffeeAndCode/puppeteer-heroku-buildpack  --app APP_NAME
+heroku buildpacks:add https://github.com/CoffeeAndCode/puppeteer-heroku-buildpack  --app XXXXAPP_NAMEXXXX
 ```
 at heroku project directory.
 
