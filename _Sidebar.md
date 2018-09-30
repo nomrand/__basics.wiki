@@ -13,3 +13,8 @@
 
 - [API](https://github.com/nomrand/__basics/wiki/Google--API)
 
+
+### Other
+
+- [develop](https://github.com/nomrand/__basics/wiki/Other--develop)
+
