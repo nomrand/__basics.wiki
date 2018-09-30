@@ -1,6 +1,8 @@
 
 # Google Photo API (REST I/F API) 
 ## Get Application Code
+Ref. *https://int128.hatenablog.com/entry/2018/06/06/234653*
+
 access url bellow by browser
 ```
 https://accounts.google.com/o/oauth2/v2/auth?client_id=XXXXCLIENT_IDXXXX&response_type=code&scope=https://www.googleapis.com/auth/photoslibrary&redirect_uri=urn:ietf:wg:oauth:2.0:oob
