@@ -25,3 +25,7 @@ object specific
         Debug.Log("message for other object", other);
 ```
 
+log file
+```
+C:\Users\[UserName]\AppData\Local\Unity\Editor\Editor.log
+```
