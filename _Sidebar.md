@@ -12,6 +12,7 @@
 ### Unity
 
 - [Sample Project](https://github.com/nomrand/__basics/tree/master/unity)
+- [Inspector](https://github.com/nomrand/__basics/wiki/Unity--Inspector)
 
 ### Google
 
