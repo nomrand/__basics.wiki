@@ -13,6 +13,7 @@
 
 - [Sample Project](https://github.com/nomrand/__basics/tree/master/unity)
 - [Inspector(Attribute)](https://github.com/nomrand/__basics/wiki/Unity--Inspector--Attribute)
+- [Debugging](https://github.com/nomrand/__basics/wiki/Unity--Debugging)
 
 ### Google
 
