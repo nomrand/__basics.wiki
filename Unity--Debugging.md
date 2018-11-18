@@ -18,7 +18,7 @@ normal logging.
 ```
 
 object specific
-(clicked the log message in console, specific object marked)
+(click the log message in console, specific object marked)
 ```
         // Object specific
         Debug.Log("message for this object", this);
