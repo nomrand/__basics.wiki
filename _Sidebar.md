@@ -12,7 +12,7 @@
 ### Unity
 
 - [Sample Project](https://github.com/nomrand/__basics/tree/master/unity)
-- [Inspector(Attribute)](https://github.com/nomrand/__basics/wiki/Unity--Inspector--Inspector--Attribute)
+- [Inspector(Attribute)](https://github.com/nomrand/__basics/wiki/Unity--Inspector--Attribute)
 
 ### Google
 
