@@ -15,13 +15,13 @@ Just change the appearance of Inspcetor.
 
 ```
 public class SomeScript: MonoBehaviour {
-[Header("Start Header Here")]
-public int someValue1;
-[Space]
-public int someValue2;
-[Space]
-[Space]
-public int someValue3;
+    [Header("Start Header Here")]
+    public int someValue1;
+    [Space]
+    public int someValue2;
+    [Space]
+    [Space]
+    public int someValue3;
 ...
 ```
 
@@ -30,11 +30,11 @@ Hide public value and show private value.
 
 ```
 public class SomeScript: MonoBehaviour {
-[HideInInspector]
-public int hiddenValue;
+    [HideInInspector]
+    public int hiddenValue;
 
-[SerializeField]
-private int dispValue;
+    [SerializeField]
+    private int dispValue;
 ...
 ```
 
