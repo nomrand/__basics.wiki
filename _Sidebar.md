@@ -13,6 +13,7 @@
 
 - [Sample Project](https://github.com/nomrand/__basics/tree/master/unity)
 - [Joints](https://github.com/nomrand/__basics/wiki/Unity--Joints)
+- [Anchors & Pivots](https://github.com/nomrand/__basics/wiki/Unity--Anchors_Pivots)
 - [Inspector(Attribute)](https://github.com/nomrand/__basics/wiki/Unity--Inspector--Attribute)
 - [Debugging](https://github.com/nomrand/__basics/wiki/Unity--Debugging)
 
