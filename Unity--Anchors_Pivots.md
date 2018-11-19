@@ -4,7 +4,7 @@ Anchor = Where to set base of parent point.
 * position = set child & parent endpoint(if set Left-Top, child Left-Top point and parent Left-Top point are same)
 * pivot = set pivot point to endpoint of child(Left-Top/Right-Bottom/Center-Middle/Other...)
 
-[[image/unity/rect_anchor_fixedsize.gif]]
+[[images/unity/rect_anchor_fixsize.gif]]
 
 ### Stretched UI([Anchor]-[Min/Max] are different)
 * position = set distance of Left/Right or Top/Bottom (size is automatically stretched)
@@ -12,4 +12,4 @@ Anchor = Where to set base of parent point.
   * width stretched(RightLine of Preset Window)=set how-far from Left/Right Endpoint of parent.
 * pivot = .... *same as fixed size UI* ....
 
-[[image/unity/rect_anchor_stretchsize.png]]
+[[images/unity/rect_anchor_stretchsize.png]]
