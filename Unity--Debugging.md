@@ -57,5 +57,5 @@ private void OnDrawGizmosSelected()
 }
 ```
 
-[[images/unity/debug_gizmo_draw.png]]
+[[images/unity/debug_gizmo_draw.jpg]]
 
