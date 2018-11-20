@@ -33,6 +33,13 @@
 
 [[images/unity/Particle_Smoke.png]]
 
+## Bloold
+1. Create image (png has transparent)
+*In Unity*
+2. Drag & Drop the image to Unity (create image sprite)
+3. Create Material
+   1. Set [Shader] to [Partilces/Multiple(double)]  (color & alpha enable?) 
+   2. Set the image
+   3. Set the Material to Particle Renderer
 
-
-
+[[images/unity/Particle_Blood.gif]]
