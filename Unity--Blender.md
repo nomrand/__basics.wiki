@@ -6,7 +6,7 @@ In Blender, [File > Export > FBX] setting,
 * check ON [Apply Transform]
 
 
-[[images/unity/blender_fbx_export.png]]
+[[images/blender/blender_fbx_export.png]]
 
 goes to axis
 
@@ -15,5 +15,27 @@ goes to axis
 |x|x|
 |z|y|
 |y|z|
+
+
+## Animation
+# Add Bones to Model
+1. Crate model (sigle object, or multiple objects)
+
+[[images/blender/rig_001.png]]
+
+2. Add Armature ([Add] -> [Armature] -> [Single Bone])
+
+[[images/blender/rig_002.png]]
+
+3. Select models(create at 1.), and Armature(create at 2.), and then Ctrl+P -> [With Automatic Weights]
+
+   (Shift + Right-Click to select multiple objects)
+
+[[images/blender/rig_003.png]]
+
+Then [Pose Mode], model move allow bones(armatures).
+
+
+
 
 
