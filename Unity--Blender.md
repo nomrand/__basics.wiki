@@ -36,6 +36,16 @@ goes to axis
 Then [Pose Mode], model move allow bones(armatures).
 
 
+# Create Animation
+_http://www.project-unknown.jp/entry/2017/05/06/205948_
 
+1. Show DopeSheet 
+
+[[images/blender/dope_sheet.gif]]
+
+2. Change to [Action Editor], and name Action (ex. RunningForm)
+3. Select Bones, Insert KeyFrame ([I] key) -> LotRoc or LotRocScale
+
+(Repeat number of animations)
 
 
