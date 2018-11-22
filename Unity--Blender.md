@@ -48,4 +48,15 @@ _http://www.project-unknown.jp/entry/2017/05/06/205948_
 
 (Repeat number of animations)
 
+4. Export .fbx file
 
+# Unity Import
+1. Drag & Drop the .fbx file
+2. Add [Animator Conroller] in *Project Window*. and double-click.
+3. Add State in [Animator], add State of each animation, and set Motion (In Fbx Prefab)
+
+[[images/blender/anime_001.png]]
+
+4. Drag to Prefab to Hierarchy, (Option)[Mesh Collider] has Mesh (In Fbx Prefab).
+
+[[images/blender/anime_002.png]]
