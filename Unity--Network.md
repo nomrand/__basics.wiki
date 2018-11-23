@@ -79,3 +79,23 @@ In sub-routine,
     }
 ```
 
+## Put
+### Raw Bytes
+In sub-routine,
+
+```
+    IEnumerator PutData(byte[] bytes)
+    {
+        UnityWebRequest www = UnityWebRequest.Put(***URL***, bytes);
+        yield return www.SendWebRequest();
+
+        if (www.isNetworkError || www.isHttpError)
+        {
+            Debug.Log(www.error);
+        }
+        else
+        {
+            Debug.Log("Upload complete!");
+        }
+    }
+```
