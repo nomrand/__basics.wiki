@@ -1,4 +1,9 @@
 # Layout
+for real view, use command bellow.
+```
+gpio readall
+```
+
 |    |PIN No.  | |PIN No.|    |
 |----|----     |-|----   |----|
 |3.3V|1 (*1)   | |2      |5V|
@@ -50,11 +55,15 @@ will create "/sys/class/gpio/gpio21" directory
 echo out > /sys/class/gpio/gpio21/direction
 ```
 
-3. ON/OFF 3.3V
+3. read/write to in/out
 ```
-# ON
+# for In pin (read)
+cat /sys/class/gpio/gpio21/value
+
+# for Out pin (write)
+## ON 3.3V
 echo 1 > /sys/class/gpio/gpio21/value
-# OFF
+## OFF
 echo 0 > /sys/class/gpio/gpio21/value
 ```
 
