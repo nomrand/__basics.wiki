@@ -30,3 +30,19 @@ static ip_address=192.168.0.51/24
 static routers=192.168.0.1
 static domain_name_servers=192.168.0.1
 ```
+
+## Tool Install
+### pip
+get [get-pip.py] from (https://bootstrap.pypa.io/get-pip.py)
+```
+sudo python3 get-pip.py
+```
+
+### RPi.GPIO (python module)
+```
+# for python2.x
+sudo pip install python-rpi.gpio
+# for python3.x
+sudo pip install python3-rpi.gpio
+```
+
