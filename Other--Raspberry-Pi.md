@@ -30,3 +30,17 @@ static ip_address=192.168.0.51/24
 static routers=192.168.0.1
 static domain_name_servers=192.168.0.1
 ```
+
+
+
+# Limits
+## GPIO
+### Output
+* Max 16mA per GPIO 1pin
+* Amount 50mA on All out GPIO pins
+
+### Input
+* range 0V - 3.3V
+  * 0V - 0.8V -> read 0V
+  * 0.8V - 1.3V -> unknown
+  * 1.3V - 3.3V -> read 3.3V
