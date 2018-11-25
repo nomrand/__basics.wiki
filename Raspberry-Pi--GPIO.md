@@ -74,4 +74,41 @@ echo 21 > /sys/class/gpio/unexport
 will delete "/sys/class/gpio/gpio21" directory
 
 
+# Controll by Python
+### Example
+```
+import RPi.GPIO as GPIO
+import time
 
+## GPIO No. mode
+GPIO.setmode(GPIO.BCM)
+# or
+## PIN No. mode
+# GPIO.setmode(GPIO.BOARD)
+
+## IN/OUT setting
+# PinNo = 20
+# GPIO.setup(PinNo, GPIO.OUT)
+# GPIO.setup(PinNo, GPIO.IN)
+
+## OUT
+# GPIO.output(PinNo, 1)
+# GPIO.output(PinNo, 0)
+## IN
+# GPIO.input(PinNo)
+
+
+# Example
+PinNo = 20
+GPIO.setup(PinNo, GPIO.OUT)
+try:
+    for i in range(30):
+        GPIO.output(PinNo, 1)
+        time.sleep(1)
+        GPIO.output(PinNo, 0)
+        time.sleep(1)
+        
+finally:
+    ## GPIO use Finished
+    GPIO.cleanup()
+```
