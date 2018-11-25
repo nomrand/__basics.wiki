@@ -1,5 +1,4 @@
-# GPIO
-## Layout
+# Layout
 |    |PIN No.  | |PIN No.|    |
 |----|----     |-|----   |----|
 |3.3V|1 (*1)   | |2      |5V|
@@ -36,3 +35,34 @@
   * 0V - 0.8V -> read 0V
   * 0.8V - 1.3V -> unknown
   * 1.3V - 3.3V -> read 3.3V
+
+
+# Controll by Shell
+## /sys/class/gpio (ex. for GPIO 21)
+1. write GPIO No. to use (Not pinNo)
+```
+echo 21 > /sys/class/gpio/export
+```
+will create "/sys/class/gpio/gpio21" directory
+
+2. write in/out to gpio direction file (ex. for output pin)
+```
+echo out > /sys/class/gpio/gpio21/direction
+```
+
+3. ON/OFF 3.3V
+```
+# ON
+echo 1 > /sys/class/gpio/gpio21/value
+# OFF
+echo 0 > /sys/class/gpio/gpio21/value
+```
+
+4. use finished
+```
+echo 21 > /sys/class/gpio/unexport
+```
+will delete "/sys/class/gpio/gpio21" directory
+
+
+
