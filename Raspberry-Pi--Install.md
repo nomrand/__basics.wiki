@@ -32,13 +32,13 @@ static domain_name_servers=192.168.0.1
 ```
 
 ## Tool Install
-### pip
+### pip (only LITE installed need)
 get [get-pip.py] from (https://bootstrap.pypa.io/get-pip.py)
 ```
 sudo python3 get-pip.py
 ```
 
-### RPi.GPIO (python module)
+### RPi.GPIO (python module) (only LITE installed need)
 ```
 # for python2.x
 sudo pip install python-rpi.gpio
