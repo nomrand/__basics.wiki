@@ -27,9 +27,13 @@
 
 - [API](https://github.com/nomrand/__basics/wiki/Google--API)
 
+### Raspberry Pi
+
+- [Install](https://github.com/nomrand/__basics/wiki/Raspberry-Pi--Install)
+- [GPIO](https://github.com/nomrand/__basics/wiki/Raspberry-Pi--GPIO)
+
 
 ### Other
 
 - [develop](https://github.com/nomrand/__basics/wiki/Other--develop)
-- [Raspberry Pi](https://github.com/nomrand/__basics/wiki/Other--Raspberry-Pi)
 
