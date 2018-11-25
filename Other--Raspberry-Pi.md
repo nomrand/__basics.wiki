@@ -16,6 +16,6 @@ pi@raspberrypi:~ $ sudo raspi-config
 ```
 
 configure Setting like ...
-* wi-fi (wi-fi adaptor needed)
+* wi-fi (wi-fi adaptor needed & be aware of supportted bandwidth 2.4G/5G)
 * Keyboad Layout
 (ex. Generic　105-key(Intl) PC -> Other -> Japanese -> Japanese - Japanese(OADG 109A) -> The default for the keyboard layout -> No compose key)
