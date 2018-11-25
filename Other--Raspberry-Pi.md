@@ -1,0 +1,21 @@
+# Install
+## OS Install
+### Create OS Image SD Card
+1. Prepare SD Card 
+(https://www.raspberrypi.org/downloads/)
+ * 8GB=>Go officail site Way(Install from NOOBS)
+ * 4GB=>Download [RASPBIAN STRETCH LITE] (=2GB)
+   1. SD Format by some kind of formatter
+   2. Burn Downloaded .img file by some tool (like balenaEtcher)
+
+* anyway, empty [ssh] file in SDCard boot drive  needed to use ssh
+
+### Initial Setting
+```
+pi@raspberrypi:~ $ sudo raspi-config
+```
+
+configure Setting like ...
+* wi-fi (wi-fi adaptor needed)
+* Keyboad Layout
+(ex. Generic　105-key(Intl) PC -> Other -> Japanese -> Japanese - Japanese(OADG 109A) -> The default for the keyboard layout -> No compose key)
