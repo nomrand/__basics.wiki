@@ -33,8 +33,8 @@ static domain_name_servers=192.168.0.1
 
 
 
-# Limits
-## GPIO
+# GPIO
+## Layout
 |    |PIN No.  | |PIN No.|    |
 |----|----     |-|----   |----|
 |3.3V|1 (*1)   | |2      |5V|
@@ -62,11 +62,11 @@ static domain_name_servers=192.168.0.1
 * *2 GPIO with Resist
 * *3 I2C EEPROM
 
-### Output
+### Output Limit
 * Max 16mA per GPIO 1pin
 * Amount 50mA on All out GPIO pins
 
-### Input
+### Input Limit
 * range 0V - 3.3V
   * 0V - 0.8V -> read 0V
   * 0.8V - 1.3V -> unknown
