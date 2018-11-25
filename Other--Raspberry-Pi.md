@@ -3,8 +3,8 @@
 ### Create OS Image SD Card
 1. Prepare SD Card 
 (https://www.raspberrypi.org/downloads/)
- * 8GB=>Go officail site Way(Install from NOOBS)
- * 4GB=>Download [RASPBIAN STRETCH LITE] (=2GB)
+ * 8GB -> Do officail site way (Install from NOOBS)
+ * 4GB -> Download [RASPBIAN STRETCH LITE] (=2GB)
    1. SD Format by some kind of formatter
    2. Burn Downloaded .img file by some tool (like balenaEtcher)
 
