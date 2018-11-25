@@ -1,5 +1,5 @@
 # Layout
-for real view, use command bellow.
+for real view, use command bellow. (if gpio installed)
 ```
 gpio readall
 ```
