@@ -31,4 +31,5 @@
 ### Other
 
 - [develop](https://github.com/nomrand/__basics/wiki/Other--develop)
+- [Raspberry Pi](https://github.com/nomrand/__basics/wiki/Other--Raspberry-Pi)
 
