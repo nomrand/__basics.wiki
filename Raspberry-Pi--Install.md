@@ -21,6 +21,9 @@ configure Setting like ...
 (ex. Generic　105-key(Intl) PC -> Other -> Japanese -> Japanese - Japanese(OADG 109A) -> The default for the keyboard layout -> No compose key)
 
 * static IP
+
+ * * for wi-fi static ip (if you are in wireless network),
+
 Edit [/etc/dhcpcd.conf] file to connecting network.
 add bottom of file.
 
@@ -30,6 +33,19 @@ static ip_address=192.168.0.51/24
 static routers=192.168.0.1
 static domain_name_servers=192.168.0.1
 ```
+
+ * * for wired network (no DHCP condition. ether connect fallback),
+
+uncomment eth0 (=ether connect interface) static ip setting.
+like ras-pi (= headless environment), should set fallback setting) 
+```
+profile static_eth0
+static ip_address=192.168.1.23/24
+static routers=192.168.1.1
+static domain_name_servers=192.168.1.1
+```
+
+
 
 ## Tool Install
 ### pip (only LITE installed need)
