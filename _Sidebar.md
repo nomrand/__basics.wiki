@@ -32,6 +32,9 @@
 - [Install](https://github.com/nomrand/__basics/wiki/Raspberry-Pi--Install)
 - [GPIO](https://github.com/nomrand/__basics/wiki/Raspberry-Pi--GPIO)
 
+### Arduino
+
+- [Install](https://github.com/nomrand/__basics/wiki/Arduino--Install)
 
 ### Other
 
