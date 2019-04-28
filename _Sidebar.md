@@ -23,6 +23,10 @@
 - [Debugging(Log/Gizmo)](https://github.com/nomrand/__basics/wiki/Unity--Debugging)
 - [* Blender](https://github.com/nomrand/__basics/wiki/Unity--Blender)
 
+### Django
+
+- [Install](https://github.com/nomrand/__basics/wiki/Django--Install)
+
 ### Google
 
 - [API](https://github.com/nomrand/__basics/wiki/Google--API)
