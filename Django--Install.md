@@ -71,3 +71,19 @@ class Datas(models.Model):
 python manage.py makemigrations [appname]
 python manage.py migrate [appname]
 ```
+
+### add model to Django admin
+add below to [appname]/admin.py
+```
+from django.contrib import admin
+from .models import [Model-Class-Name]
+
+admin.site.register([Model-Class-Name])
+```
+
+## Django admin
+```
+python manage.py runserver
+python manage.py createsuperuser
+```
+then open [http://127.0.0.1:8000/admin/] in browser
